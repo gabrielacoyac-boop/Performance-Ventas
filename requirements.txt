@@ -1,4 +1,5 @@
-streamlit
-redshift-connector
-pandas
-python-dateutil
+streamlit==1.40.0
+redshift-connector==2.0.909
+pandas==2.2.3
+python-dateutil==2.9.0
+lxml==4.9.4
