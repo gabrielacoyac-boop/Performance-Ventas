@@ -1,0 +1,4 @@
+streamlit
+redshift-connector
+pandas
+python-dateutil
